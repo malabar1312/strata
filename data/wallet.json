@@ -1,16 +1,16 @@
 {
- "total": NaN,
- "invested": NaN,
+ "total": 8599.38,
+ "invested": 7909.02,
  "cash": 690.36,
- "pnl_eur": NaN,
- "pnl_pct": NaN,
+ "pnl_eur": -367.74,
+ "pnl_pct": -4.4,
  "holdings": [
   {
    "sym": "IWDA.AS",
    "name": "iShares Core MSCI World",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 3511.85,
+   "pnl": 7.8,
+   "weight": 44.4,
    "sector": "global_developed",
    "shares": 27.357262,
    "cost": 3259.0
@@ -18,9 +18,9 @@
   {
    "sym": "EMIM.AS",
    "name": "iShares Core MSCI EM IMI",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 2052.79,
+   "pnl": -2.8,
+   "weight": 26.0,
    "sector": "emerging_markets",
    "shares": 46.166386,
    "cost": 2112.86
@@ -28,9 +28,9 @@
   {
    "sym": "PPFB.DE",
    "name": "iShares Physical Gold",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 908.42,
+   "pnl": -6.4,
+   "weight": 11.5,
    "sector": "precious_metals",
    "shares": 13.450122,
    "cost": 971.0
@@ -38,9 +38,9 @@
   {
    "sym": "PHAG.MI",
    "name": "WisdomTree Physical Silver",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 486.86,
+   "pnl": -45.9,
+   "weight": 6.2,
    "sector": "precious_metals",
    "shares": 12.746589,
    "cost": 900.0
@@ -48,9 +48,9 @@
   {
    "sym": "COPX.MI",
    "name": "Global X Copper Miners",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 419.96,
+   "pnl": -21.3,
+   "weight": 5.3,
    "sector": "mining",
    "shares": 9.156385,
    "cost": 533.81
@@ -58,9 +58,9 @@
   {
    "sym": "WQDA.AS",
    "name": "iShares MSCI World Quality Dividend",
-   "value": NaN,
-   "pnl": NaN,
-   "weight": NaN,
+   "value": 529.14,
+   "pnl": 5.8,
+   "weight": 6.7,
    "sector": "quality_dividend",
    "shares": 47.04554,
    "cost": 500.09
@@ -676,9 +676,9 @@
    "value": 8539.4
   },
   {
-   "time": 1796788830,
-   "value": NaN
+   "time": 1796846298,
+   "value": 8599.38
   }
  ],
- "asof": "2026-12-09 04:00 UTC"
+ "asof": "2026-12-09 19:58 UTC"
 }
