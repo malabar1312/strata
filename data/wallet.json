@@ -1,8 +1,8 @@
 {
- "total": 8622.94,
- "invested": 7932.58,
+ "total": 8622.48,
+ "invested": 7932.12,
  "cash": 690.36,
- "pnl_eur": -344.18,
+ "pnl_eur": -344.64,
  "pnl_pct": -4.2,
  "holdings": [
   {
@@ -58,9 +58,9 @@
   {
    "sym": "WQDA.AS",
    "name": "iShares MSCI World Quality Dividend",
-   "value": 535.6,
-   "pnl": 7.1,
-   "weight": 6.8,
+   "value": 535.14,
+   "pnl": 7.0,
+   "weight": 6.7,
    "sector": "quality_dividend",
    "shares": 47.04554,
    "cost": 500.09
@@ -716,9 +716,9 @@
    "value": NaN
   },
   {
-   "time": 1798118132,
-   "value": 8622.94
+   "time": 1798141055,
+   "value": 8622.48
   }
  ],
- "asof": "2026-12-24 13:15 UTC"
+ "asof": "2026-12-24 19:37 UTC"
 }
